@@ -37,7 +37,7 @@ export const mockData = {
       price: 3400000,
       comparePrice: 3600000,
       stockQty: 12,
-      images: ['https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=600&auto=format&fit=crop'],
+      images: ['/images/products/prod_iphone_15.png'],
       specs: { Screen: '6.7 in OLED', RAM: '8GB', Battery: '4441 mAh' }
     },
     {
@@ -50,7 +50,7 @@ export const mockData = {
       price: 3200000,
       comparePrice: 3500000,
       stockQty: 8,
-      images: ['https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=600&auto=format&fit=crop'],
+      images: ['/images/products/prod_s24_ultra.png'],
       specs: { Screen: '6.8 in LTPO', RAM: '12GB', Battery: '5000 mAh' }
     },
     {
@@ -63,7 +63,7 @@ export const mockData = {
       price: 4800000,
       comparePrice: 5200000,
       stockQty: 5,
-      images: ['https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=600&auto=format&fit=crop'],
+      images: ['/images/products/prod_macbook_pro.png'],
       specs: { Screen: '14.2 in Retina', CPU: 'M3 8-Core', RAM: '8GB' }
     },
     {
@@ -76,7 +76,7 @@ export const mockData = {
       price: 650000,
       comparePrice: 750000,
       stockQty: 25,
-      images: ['https://images.unsplash.com/photo-1588449668365-d15e397f6787?q=80&w=600&auto=format&fit=crop'],
+      images: ['/images/products/prod_airpods_pro.png'],
       specs: { ANC: 'Yes', Battery: '6 hrs', Case: 'MagSafe' }
     }
   ],
@@ -84,13 +84,13 @@ export const mockData = {
     {
       id: '1',
       title: 'Upgrade to Titanium',
-      imageUrl: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=1200&auto=format&fit=crop',
+      imageUrl: '/images/banners/banner_iphone.png',
       link: '/products/iphone-15-pro-max'
     },
     {
       id: '2',
       title: 'MacBook Pro Supercharged by M3',
-      imageUrl: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop',
+      imageUrl: '/images/banners/banner_macbook.png',
       link: '/products/macbook-pro-14-m3'
     }
   ]
